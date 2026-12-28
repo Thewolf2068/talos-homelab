@@ -85,7 +85,7 @@ maintainerr:
   enabled: true
   image:
     repository: "ghcr.io/maintainerr/maintainerr"
-    tag: "3.30.1@sha256:8251a1f0ba5d71acc878846a727fba566ec87cbfbf6a914fb881a5953af53d46"
+    tag: "3.36.0@sha256:ed961c3beeaffe85a5863f18deee58a73ab9877041f6724770aca10efe054b56"
   port: "6246"
   subdomain: "maintainerr"
 
