@@ -93,7 +93,7 @@ syncyomi:
   enabled: true
   image:
     repository: "ghcr.io/syncyomi/syncyomi"
-    tag: "v1.6.0@sha256:0fc4436beb54ecd6af2fcb382468adbf413cf68690ed6e454763623626d56c3e"
+    tag: "v1.9.2@sha256:bc3a843a4ab2cf258a1f3465afdc7a7f28622d324597bee6aa62f35c7a7cc800"
   port: "8282"
   subdomain: "syncyomi"
 
